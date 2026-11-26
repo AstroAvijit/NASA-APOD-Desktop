@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=NASA APOD Desktop
+Comment=NASA Astronomy Picture of the Day wallpaper
+Exec=nasa-apod-desktop
+Icon=nasa-apod-desktop
+Terminal=false
+Categories=Science;Astronomy;Utility;
+StartupNotify=true
