@@ -18,7 +18,7 @@ def _first_nonempty(data: dict, *keys):
         if isinstance(value, str) and value.strip():
             return value.strip()
     return None
-    
+
 def _get_original_asset_url(image_url: str) -> str | None:
     """Resolve NASA's dynamic-image URL to its original DAM asset URL."""
     parsed = urlparse(image_url)
